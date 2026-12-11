@@ -100,11 +100,21 @@ Backend Developer with **4+ years** of experience designing scalable, high-perfo
 | [**User Chat Backend**](https://github.com/madan-lal-suthar/user_chat_backend) | Backend API for a user-to-user chat app | TypeScript · Node.js |
 | [**World Market Backend**](https://github.com/madan-lal-suthar/world_market_backend_project) | Marketplace backend service | Java |
 
+### 🏆 Achievements
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=madan-lal-suthar&theme=onedark&no-frame=true&no-bg=true&margin-w=6&row=1&column=7" alt="GitHub trophies" />
+</p>
+
 ### 📊 GitHub stats
 
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=madan-lal-suthar&show_icons=true&hide_border=true&theme=github_dark" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=madan-lal-suthar&layout=compact&hide_border=true&theme=github_dark" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=madan-lal-suthar&theme=github-dark-blue&hide_border=true" alt="GitHub streak" />
 </p>
 
 <p align="center"><i>Always happy to connect, feel free to reach out!</i></p>
