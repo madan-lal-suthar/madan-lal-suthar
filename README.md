@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Madan Lal Suthar 👋</h1>
+<h1 align="center">Hi, I'm Madan Lal 👋</h1>
 <h3 align="center">Backend Developer · Java · Spring Boot · Node.js · TypeScript</h3>
 
 <p align="center">
