@@ -103,14 +103,14 @@ Backend Developer with **4+ years** of experience designing scalable, high-perfo
 ### 🏆 Achievements
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=madan-lal-suthar&theme=onedark&no-frame=true&no-bg=true&margin-w=6&row=1&column=7" alt="GitHub trophies" />
+  <img src="https://github-trophies.vercel.app/?username=madan-lal-suthar&theme=onedark&no-frame=true&no-bg=true&margin-w=6&row=1&column=7" alt="GitHub trophies" />
 </p>
 
 ### 📊 GitHub stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=madan-lal-suthar&show_icons=true&hide_border=true&theme=github_dark" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=madan-lal-suthar&layout=compact&hide_border=true&theme=github_dark" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=madan-lal-suthar&theme=github_dark" alt="GitHub stats" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=madan-lal-suthar&theme=github_dark" alt="Top languages" />
 </p>
 
 <p align="center">
